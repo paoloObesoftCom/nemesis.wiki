@@ -11,7 +11,6 @@
 
 È possiblie installare la distro su una macchina virtuale usando [http://www.wmware.com/products/workstation/ WMware Workstation 7], personalmente uso una distro Fedora 8 su macchina virtuale per compilare le immagini Nemesis, installata su un OS Host Windows 7 Pro.
 
-
 '''Attenzione! non eseguire MAI la compilazione come utente root'''
 == Procedura: ==
 * Creare una cartella, per es. '''NEMESISCSP''', nella vostra Home directory
