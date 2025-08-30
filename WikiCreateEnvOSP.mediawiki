@@ -28,7 +28,7 @@ svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis
 
 * Download CSP source trunk (via HTTP)
 
-svn co http://osp.nemesis.tv/repos/Nemesis/trunk nemesis
+ svn co http://osp.nemesis.tv/repos/Nemesis/trunk nemesis
 
 * Copiare il contenuto  dalla cartella '''~/NEMESISCSP/nemesis/support''' nella cartella '''~/NEMESISCSP''' ed eseguire lo script '''install.sh''' based on original script by adenin (visit '''[http://www.i-have-a-dreambox.com/wbb2/thread.php?threadid=101254&hilight=install+sh+adenin IHAD]''' for support) modified and fixed by Gianathem
 
