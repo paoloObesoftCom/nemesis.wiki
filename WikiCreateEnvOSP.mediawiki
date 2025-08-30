@@ -20,13 +20,13 @@
 
 * Spostarsi nella cartella '''~/NEMESISCSP'''
 
-cd ~/NEMESISCSP
+ cd ~/NEMESISCSP
 
 * Scaricare i sorgenti Nemesis e salvarli nella cartella '''~/NEMESISCSP/nemesis'''
 
 * Download CSP source trunk (via SVN)
 
-svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis
+ svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis
 
 * Download CSP source trunk (via HTTP)
 
