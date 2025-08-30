@@ -16,7 +16,7 @@
 
 <code>mkdir ~/NEMESISCSP</code>
 
-* Spostarsi nella cartella ''~/NEMESISCSP''
+* Spostarsi nella cartella '''~/NEMESISCSP'''
 
 <code>cd ~/NEMESISCSP</code>
 
