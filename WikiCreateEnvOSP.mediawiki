@@ -21,11 +21,12 @@
 <code>cd ~/NEMESISCSP</code>
 
 * Scaricare i sorgenti Nemesis e salvarli nella cartella '''~/NEMESISCSP/nemesis'''
-** Download CSP source trunk (via SVN)
+
+* Download CSP source trunk (via SVN)
 
 <code>svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis</code>
 
-** Download CSP source trunk (via HTTP)
+* Download CSP source trunk (via HTTP)
 
 <code>svn co http://osp.nemesis.tv/repos/Nemesis/trunk nemesis</code>
 
