@@ -11,20 +11,20 @@ Dopo le opportune verifiche, vi contattero' personalmente per darvi accesso ai s
 [http://nemesis.tv Last Nemesis Firmware]
 = Download: Source Repository =
 If you want to download the latest CSP SVN, based on [http://git.opendreambox.org/?p=enigma2.git;a=shortlog;h=refs/heads/experimental enigma2 experimental head] version, just do:
-{{{
+<code>
 svn --username USER --password PASSWORD co svn://svn.obesoft.com/Nemesis/trunk nemesis
-}}}
+</code>
 = How to: Create an Image =
-1. [[WikiCreateEnvOSP|Create Nemesis CSP Environement]]
-2. [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
-3. [[WikiCreateEnvOEE1|Create an Enigma1 OE 1.5 image for dm500plus,dm600pvr and dm7020]]
-4. [[WikiCreateEnv|Create an Enigma2 OE 1.6 image for dm500hd, dm800, dm7025 and dm8000]]
-5. [[WikiUseMakeCVS|How to use make_cvs_image.sh]]
-6. [[WikiUseMakeE1|How to use make_e1_image.sh]]
-7. [[WikiUseMake|How to use make_e2_image.sh]]
-8. [[WikiUpdate|How to update enigma2 sources and openembedded (OE) environement]]
-9. [[WikiUseCheckDiff|How to use checkdiff.sh]]
-10. [[WikiUseSrcPatch|How to use src_patch.sh ]]
+# [[WikiCreateEnvOSP|Create Nemesis CSP Environement]]
+# [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
+# [[WikiCreateEnvOEE1|Create an Enigma1 OE 1.5 image for dm500plus,dm600pvr and dm7020]]
+# [[WikiCreateEnv|Create an Enigma2 OE 1.6 image for dm500hd, dm800, dm7025 and dm8000]]
+# [[WikiUseMakeCVS|How to use make_cvs_image.sh]]
+# [[WikiUseMakeE1|How to use make_e1_image.sh]]
+# [[WikiUseMake|How to use make_e2_image.sh]]
+# [[WikiUpdate|How to update enigma2 sources and openembedded (OE) environement]]
+# [[WikiUseCheckDiff|How to use checkdiff.sh]]
+# [[WikiUseSrcPatch|How to use src_patch.sh ]]
 = Other Project =
 * [[WikiStayUp|Stay UP - For lazy people]]
 = Link =
