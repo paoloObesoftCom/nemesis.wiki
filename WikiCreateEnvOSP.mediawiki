@@ -16,7 +16,7 @@
 
 <code>mkdir ~/NEMESISCSP</code>
 
-* Spostarsi nella cartella '''~/NEMESISCSP'''
+* Spostarsi nella cartella ''~/NEMESISCSP''
 
 <code>cd ~/NEMESISCSP</code>
 
@@ -39,6 +39,6 @@ cp -r nemesis/support/* .
 
 == Create Nemesis images ==
 
-1. [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
-2. [[WikiCreateEnvOEE1|Create an Enigma1 OE 1.5 image for dm500plus,dm600pvr and dm7020]]
-3. [[WikiCreateEnv|Create an Enigma2 OE 1.6 image for dm800, dm7025 and dm8000]]
+# [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
+# [[WikiCreateEnvOEE1|Create an Enigma1 OE 1.5 image for dm500plus,dm600pvr and dm7020]]
+# [[WikiCreateEnv|Create an Enigma2 OE 1.6 image for dm800, dm7025 and dm8000]]
