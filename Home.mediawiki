@@ -11,9 +11,7 @@ Dopo le opportune verifiche, vi contattero' personalmente per darvi accesso ai s
 [http://nemesis.tv Last Nemesis Firmware]
 = Download: Source Repository =
 If you want to download the latest CSP SVN, based on [http://git.opendreambox.org/?p=enigma2.git;a=shortlog;h=refs/heads/experimental enigma2 experimental head] version, just do:
-<code>
-svn --username USER --password PASSWORD co svn://svn.obesoft.com/Nemesis/trunk nemesis
-</code>
+<code>svn --username USER --password PASSWORD co svn://svn.obesoft.com/Nemesis/trunk nemesis</code>
 = How to: Create an Image =
 # [[WikiCreateEnvOSP|Create Nemesis CSP Environement]]
 # [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
