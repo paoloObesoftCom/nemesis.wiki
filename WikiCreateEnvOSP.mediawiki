@@ -1,0 +1,36 @@
+= Create an Nemesis CSP Environement =
+== Prerequisiti: ==
+* Avere una delle seguenti distro linux installate (fonte adenin):
+ * (k)ubuntu: 5.10, 6.06.1, 8.04.1, 8.10, 9.04 ,9.10, 10.4 (con sed 4.1.5)
+ * SuSE: 11.1
+ * Fedora: >=8 
+ * Debian Lenny
+* Verficare di avere almeno 10 Gb di disco libero per ogni immagine e2, per sicurezza vi consiglio di avere almeno 40 GB di spazio a disposizione.
+* Per accellerare i tempi di compilazione, consiglio di mettere gli ambienti di sviluppo su un'altro disco fisico.
+* Attivare sudo per l'utente che usate per compilare[[BR]]
+È possiblie installare la distro su una macchina virtuale usando [http://www.wmware.com/products/workstation/ WMware Workstation 7], personalmente uso una distro Fedora 8 su macchina virtuale per compilare le immagini Nemesis, installata su un OS Host Windows 7 Pro.
+
+||[[Image(htdocs:attention.gif)]]||||'''Attenzione! non eseguire MAI la compilazione come utente root'''||
+== Procedura: ==
+* Creare una cartella, per es. '''NEMESISCSP''', nella vostra Home directory
+<code>
+mkdir ~/NEMESISCSP
+</code>
+* Spostarsi nella cartella '''~/NEMESISCSP'''
+<code>cd ~/NEMESISCSP</code>
+* Scaricare i sorgenti Nemesis e salvarli nella cartella '''~/NEMESISCSP/nemesis'''
+ * Download CSP source trunk (via SVN)
+<code>svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis</code>
+ * Download CSP source trunk (via HTTP)
+<code>svn co http://osp.nemesis.tv/repos/Nemesis/trunk nemesis</code>
+* Copiare il contenuto  dalla cartella '''~/NEMESISCSP/nemesis/support''' nella cartella '''~/NEMESISCSP''' ed eseguire lo script '''install.sh''' based on original script by adenin (visit '''[http://www.i-have-a-dreambox.com/wbb2/thread.php?threadid=101254&hilight=install+sh+adenin IHAD]''' for support) modified and fixed by Gianathem
+<code>
+cp -r nemesis/support/* .
+./install.sh
+</code>
+
+== Create Nemesis images ==
+
+1. [[WikiCreateEnvCVSE1|Create an Enigma1 CVS image for dm500, dm56x0 and dm7000]]
+2. [[WikiCreateEnvOEE1|Create an Enigma1 OE 1.5 image for dm500plus,dm600pvr and dm7020]]
+3. [[WikiCreateEnv|Create an Enigma2 OE 1.6 image for dm800, dm7025 and dm8000]]
