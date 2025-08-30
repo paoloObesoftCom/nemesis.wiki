@@ -13,15 +13,15 @@
 ||[[Image(htdocs:attention.gif)]]||||'''Attenzione! non eseguire MAI la compilazione come utente root'''||
 == Procedura: ==
 * Creare una cartella, per es. '''NEMESISCSP''', nella vostra Home directory
-<code>
-mkdir ~/NEMESISCSP
-</code>
+<code>mkdir ~/NEMESISCSP</code>
+
 * Spostarsi nella cartella '''~/NEMESISCSP'''
 <code>cd ~/NEMESISCSP</code>
+
 * Scaricare i sorgenti Nemesis e salvarli nella cartella '''~/NEMESISCSP/nemesis'''
- * Download CSP source trunk (via SVN)
+* Download CSP source trunk (via SVN)
 <code>svn co svn://osp.nemesis.tv/Nemesis/trunk nemesis</code>
- * Download CSP source trunk (via HTTP)
+* Download CSP source trunk (via HTTP)
 <code>svn co http://osp.nemesis.tv/repos/Nemesis/trunk nemesis</code>
 * Copiare il contenuto  dalla cartella '''~/NEMESISCSP/nemesis/support''' nella cartella '''~/NEMESISCSP''' ed eseguire lo script '''install.sh''' based on original script by adenin (visit '''[http://www.i-have-a-dreambox.com/wbb2/thread.php?threadid=101254&hilight=install+sh+adenin IHAD]''' for support) modified and fixed by Gianathem
 <code>
