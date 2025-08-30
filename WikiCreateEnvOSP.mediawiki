@@ -7,7 +7,8 @@
  * Debian Lenny
 * Verficare di avere almeno 10 Gb di disco libero per ogni immagine e2, per sicurezza vi consiglio di avere almeno 40 GB di spazio a disposizione.
 * Per accellerare i tempi di compilazione, consiglio di mettere gli ambienti di sviluppo su un'altro disco fisico.
-* Attivare sudo per l'utente che usate per compilare[[BR]]
+* Attivare sudo per l'utente che usate per compilare
+
 È possiblie installare la distro su una macchina virtuale usando [http://www.wmware.com/products/workstation/ WMware Workstation 7], personalmente uso una distro Fedora 8 su macchina virtuale per compilare le immagini Nemesis, installata su un OS Host Windows 7 Pro.
 
 '''Attenzione! non eseguire MAI la compilazione come utente root'''
